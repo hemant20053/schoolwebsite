@@ -1,0 +1,417 @@
+@media screen and (min-width:320px) and (max-width:768px) {
+    .header {
+        position: unset !important;
+    }
+
+    .header>.container {
+        margin: auto;
+        text-align: center;
+    }
+
+    .buttn button {
+        font-size: 0.9rem;
+    }
+
+    .space {
+        flex-direction: column;
+        margin-top: 0 !important;
+    }
+
+    img.img-fluid {
+        max-height: 20vh;
+    }
+
+    .fw-bold {
+        font-size: 1rem;
+    }
+
+    .sch-header .fw-bold {
+        margin-top: 1rem;
+    }
+
+    .abot {
+        flex-direction: column;
+        margin-top: 0.4rem !important;
+    }
+
+    .abot img {
+        width: 320px;
+        height: 550px;
+        margin: 20px 35px;
+    }
+
+    .abot p {
+        margin: 0rem 0rem 0rem 0rem;
+        font-size: 18px;
+    }
+
+    .mystyle img {
+        width: 100px;
+    }
+
+    .abtus img {
+        width: 320px;
+        height: 400px;
+    }
+
+    .sch img {
+        width: 150px;
+        height: 100px;
+        margin-top: 1.5rem;
+    }
+
+    .imgcontainer {
+        padding-top: 0 !important;
+    }
+
+    .imgcontainer img {
+        margin-top: 0 !important;
+    }
+
+    .cancelbtn {
+        font-size: 1rem;
+    }
+
+    span.psw {
+        display: block;
+        float: none;
+    }
+
+    .result {
+        padding: 0.7rem 1rem !important;
+        width: 100% !important;
+        margin-top: 0 !important;
+    }
+
+    form h1 {
+        font-size: 1.2rem !important;
+    }
+
+    .resultdata .container {
+        margin-top: 0 !important;
+    }
+
+    .col-md-3 {
+        margin-top: 1rem !important;
+    }
+
+    .card .card-body {
+        padding-bottom: 0 !important;
+    }
+
+    .sch-header .card {
+        margin-top: 0 !important;
+    }
+
+    .sch-header .row {
+        margin-top: 0 !important;
+    }
+
+    .cfiles {
+        width: 100%;
+    }
+
+    .ename {
+        width: 100% !important;
+    }
+
+    .sclass {
+        width: 200px !important;
+    }
+
+    .sch {
+        height: 380px;
+        margin-top: 0;
+        text-align: center;
+    }
+
+    .sch h4 {
+        font-size: 1.2rem;
+        margin-top: 1rem;
+    }
+
+    form#admissionForm {
+        margin-top: 0rem !important;
+        padding: 0 !important;
+    }
+
+    .about1 {
+        flex-direction: column;
+        margin-top: 0.5rem;
+    }
+
+    .about img {
+        margin: auto;
+    }
+
+    .about1 p {
+        margin-top: 1.5rem;
+        font-size: 1.1rem;
+    }
+
+    .about p {
+        margin: 1.5rem 0 1rem 0;
+        font-size: 1.1rem;
+    }
+
+    .abs_sch h3 {
+        font-size: 1.15rem;
+    }
+
+    .abssch h3 {
+        font-size: 1.15rem;
+    }
+
+    .mySlides {
+        margin-top: 0 !important;
+    }
+
+    .photos {
+        width: 300px;
+        height: fit-content;
+        padding-top: 0rem;
+        margin-top: 0rem;
+    }
+
+    .pictta {
+        flex-direction: column;
+        margin-top: 0rem !important;
+        padding-top: 0rem !important;
+    }
+
+    .pictta1 {
+        flex-direction: column;
+        margin-top: 0rem !important;
+        padding-top: 0rem !important;
+    }
+
+    .btns button {
+        padding: 0.3rem 1rem;
+    }
+
+    .pict img {
+        width: 280px;
+        height: auto;
+        margin: 0.5rem 0 0 0;
+    }
+
+    .abs_sch {
+        margin-left: 0rem;
+    }
+
+    .abssch img {
+        width: 220px;
+        height: auto;
+    }
+
+    .games img {
+        width: 288px;
+        height: auto;
+        margin: auto;
+    }
+
+    .map {
+        width: 290px;
+        height: auto;
+    }
+
+    .add p {
+        font-size: 14px;
+    }
+
+    .gemap {
+        margin-top: 0 !important;
+        padding-top: 0 !important;
+    }
+
+    .map iframe {
+        width: 290px;
+        height: auto;
+    }
+
+    .imgecontainer img {
+        margin-top: 1rem;
+    }
+
+    .followus {
+        margin-left: 1.9rem;
+    }
+
+    .foot .schlogo img{
+        margin: 0 0 1rem 1.5rem;
+    }
+
+    .foot {
+        flex-direction: column;
+        position: inherit;
+    }
+
+    .footer {
+        width: 100%;
+        height: auto;
+    }
+
+    .foter span i {
+        font-size: 16px;
+    }
+
+    .contno {
+        margin: 0.5rem 0 0.5rem 0;
+        font-size: 16px;
+    }
+
+    .icon span i {
+        margin: 0.5rem 0.5rem 0 0;
+        font-size: 1rem;
+    }
+
+    .icons {
+        margin: 10px 25px;
+        position: unset;
+    }
+}
+
+@media screen and (min-width:768px) and (max-width:1024px) {
+    .navbar {
+        position: unset !important;
+    }
+
+    .navbar>.container {
+        width: 100%;
+        margin: auto;
+        text-align: center;
+    }
+
+    .space {
+        flex-direction: column;
+    }
+
+    .sclass {
+        width: 200px !important;
+    }
+
+    .sch {
+        width: 50%;
+        height: 380px;
+        text-align: center;
+    }
+
+    .sch .container {
+        padding: 0;
+    }
+
+    .card-body .col {
+        margin-top: 0 !important;
+    }
+
+    .imgcontainer img {
+        margin-bottom: 0.5rem;
+        margin-top: 1rem !important;
+    }
+
+    .birth-addrs .card-body {
+        padding-bottom: 1rem !important;
+    }
+
+    .medical-info {
+        padding-bottom: 1rem;
+    }
+
+    .fw-bold {
+        font-size: 0.8rem;
+    }
+
+    .about1 {
+        flex-direction: column;
+    }
+
+    .about {
+        width: 150px;
+        height: auto;
+        margin: auto;
+    }
+
+    .about img {
+        width: 100%;
+        height: auto;
+    }
+
+    .about1 p {
+        margin: 1.5rem 0 0.5rem 3.5rem;
+        font-size: 1.1rem;
+    }
+
+    .about p {
+        margin: 20px 7px;
+    }
+
+    .abssch img {
+        margin: auto;
+        width: 390px;
+        height: auto;
+    }
+
+    .abus img {
+        width: 720px;
+    }
+
+    .cancelbtn {
+        width: 80%;
+        display: block;
+    }
+
+    .photos {
+        width: 100%;
+    }
+
+    .text {
+        font-size: 10px
+    }
+
+    .pictta {
+        flex-direction: column;
+    }
+
+    .pict img {
+        width: 500px;
+        height: auto;
+        margin: 1rem 2rem;
+    }
+
+    .games img {
+        width: 700px;
+        height: 450px;
+    }
+
+    .map {
+        width: 100%;
+    }
+
+    .gemap {
+        margin-top: 0 !important;
+        padding-top: 0;
+    }
+
+    .map iframe {
+        width: 768px;
+        height: 100vh;
+    }
+
+    .foot {
+        flex-direction: column;
+        position: unset;
+        margin: auto;
+    }
+
+    .footer {
+        width: 100%;
+    }
+
+    .foter {
+        font-size: 20px;
+    }
+
+    .icons {
+        margin: 10px 16px;
+    }
+}

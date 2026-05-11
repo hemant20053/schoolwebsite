@@ -1,0 +1,939 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box !important;
+    font-family: "Poppins", sans-serif;
+}
+
+.header {
+    width: 100%;
+    background-color: rgb(255 176 196);
+    align-items: center;
+    padding-top: 0;
+    padding-bottom: 0;
+    z-index: 1;
+    position: fixed;
+    right: 0;
+    left: 0;
+    top: 0;
+}
+
+.header .container {
+    margin-top: 0 !important;
+}
+
+.navbar-brand img {
+    width: 80px;
+    height: auto;
+    border-radius: 6px;
+}
+
+.navbar-brand {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+}
+
+.collapse ul li {
+    margin: 0 1rem;
+}
+
+.collapse ul li a {
+    border: 2px solid transparent;
+    color: #000;
+    font-weight: 600;
+}
+
+.collapse ul li a:hover {
+    border-bottom: 2px solid #384959;
+}
+
+.collapse ul li a:hover {
+    color: black;
+}
+
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='white' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+.navbar navbar-expand-lg a:not(:first-child) {
+    display: none;
+}
+
+.navbar navbar-expand-lg a.icon {
+    float: right;
+    display: block;
+}
+
+.navbar.responsive {
+    position: relative;
+}
+
+.navbar navbar-expand-lg.responsive a.icon {
+    position: absolute;
+    right: 0;
+    top: 0;
+}
+
+.navbar navbar-expand-lg.responsive a {
+    float: none;
+    display: block;
+    text-align: left;
+}
+
+.photo-box {
+    width: 140px;
+    height: 180px;
+    border: 2px dashed #999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    font-size: 12px;
+}
+
+.signature-box {
+    height: 80px;
+    border: 1px solid #000;
+}
+
+table tr td {
+    padding: 0.2rem;
+}
+
+.card-body img {
+    border-radius: 6px;
+}
+
+.sch-header .card {
+    border: none !important;
+}
+
+select {
+    padding: 0.5rem 0.2rem;
+}
+
+@media print {
+    .no-print {
+        display: none;
+    }
+
+    body {
+        background: #fff;
+    }
+}
+
+form#admissionForm {
+    margin-top: 4rem;
+}
+
+.sch-header {
+    margin-bottom: 1.5rem;
+}
+
+.logo img {
+    width: 110px;
+    height: 80px;
+    margin: 10px 26px;
+    border-radius: 10px;
+}
+
+form h1 {
+    font-size: 1.5rem;
+}
+
+.form1 {
+    margin-top: 5rem;
+}
+
+.frmb {
+    font-size: 1rem;
+}
+
+input[type=text],
+input[type=password] {
+    width: 100%;
+    padding: 0.1rem 0.5rem;
+    font-size: 16px;
+    margin: 0.1rem 0;
+    display: inline-block;
+    border: 2px solid #bcbbbb;
+}
+
+button {
+    background-color: #5470ee;
+    color: white;
+    padding: 0.5rem 1.5rem;
+    border: none;
+}
+
+.btns button {
+    background-color: #3557ef;
+    margin: 20px 0;
+}
+
+.btns button:hover {
+    opacity: 1;
+    background-color: gray;
+}
+
+.cancel-psw {
+    display: flex;
+    justify-content: space-between;
+}
+
+.cancelbtn button {
+    padding: 0.5rem 1rem;
+    font-size: 18px;
+    background-color: #f44336;
+}
+
+.cancelbtn button:hover {
+    background-color: #fc7167;
+}
+
+.imgecontainer {
+    width: 120px;
+    height: auto;
+    margin: auto;
+    margin-bottom: 1rem;
+}
+
+.imgecontainer img {
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+    margin-top: 2.5rem;
+}
+
+.imgcontainer {
+    width: 120px;
+    height: auto;
+    margin: auto;
+}
+
+.imgcontainer img {
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+    margin-top: 2rem;
+}
+
+img.schol {
+    width: 40%;
+    border-radius: 50%;
+}
+
+.container {
+    padding: 1rem;
+}
+
+span.psw {
+    padding-top: 0.5rem;
+}
+
+.cencel-psw {
+    display: flex;
+    justify-content: space-between;
+}
+
+.sch {
+    margin-top: 3.1rem;
+    height: 500px;
+    background-color: rgb(244, 244, 177);
+}
+
+.sch button {
+    margin: 0 25px;
+    font-size: 15px;
+}
+
+.sch h4 {
+    font-size: 20px;
+    text-align: center;
+}
+
+.sch button {
+    font-size: 14px;
+    border-radius: 8px;
+}
+
+.buttn button {
+    width: 140px;
+    background-color: #d15570;
+    padding: 0.5rem 1rem;
+    margin-top: 20px;
+}
+
+.buttn button:hover {
+    width: 140px;
+    background-color: rgb(19, 117, 246);
+}
+
+.buttn {
+    text-align: center;
+}
+
+.buttn a {
+    display: block;
+}
+
+.space {
+    margin-top: 3.5rem;
+    display: flex;
+    justify-content: center;
+}
+
+.form2 {
+    background-color: rgb(217, 217, 88);
+    font-size: 18px;
+    padding: 40px;
+}
+
+.schol {
+    width: 100%;
+    height: 180px;
+    position: relative;
+}
+
+.scl {
+    width: 100%;
+    height: 100%;
+}
+
+.schl {
+    display: flex;
+    margin-left: 40px;
+    justify-content: space-around;
+}
+
+.schl img {
+    width: 200px;
+    height: 140px;
+}
+
+.srn {
+    margin: 0 50px;
+}
+
+.rnu {
+    margin-left: 50px;
+}
+
+.box {
+    width: 120px;
+    height: 170px;
+    text-align: center;
+    margin: 0 10px;
+    border: 2px solid black;
+    border-radius: 5px;
+}
+
+.box h5 {
+    margin: 70px 0;
+}
+
+.uds {
+    margin: 70px 0 20px 50px;
+    display: flex;
+}
+
+.srn h3 {
+    margin-left: 70px;
+}
+
+.plb {
+    display: flex;
+}
+
+.plb label {
+    margin: 0 6px 0 0;
+}
+
+.form2 select {
+    font-size: 16px;
+    padding: 6px;
+}
+
+.form2 button {
+    font-size: 18px;
+    padding: 6px;
+}
+
+.form2 button:hover {
+    border: 2px solid black;
+    background-color: rgb(134, 157, 240);
+}
+
+.form2 input {
+    font-size: 18px;
+    padding: 6px;
+}
+
+input[type=number] {
+    width: 100%;
+    padding: 5px;
+}
+
+input[type=tel] {
+    width: 100%;
+    padding: 5px;
+}
+
+input[type=checkbox] {
+    width: 17px;
+    height: 17px;
+}
+
+input[type=radio] {
+    width: 17px;
+    height: 17px;
+}
+
+.admform button {
+    font-size: 20px;
+}
+
+.bttns button {
+    width: 110px;
+    border-radius: 8px;
+}
+
+.about1 {
+    margin-top: 3rem;
+    display: flex;
+}
+
+.about img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin: 26px 40px 40px 50px;
+}
+
+.about1 p {
+    margin: 3rem 0 0 0.5rem;
+}
+
+.abs_sch {
+    margin-left: 2rem;
+}
+
+.abs_sch h4 {
+    font-size: 16px;
+    line-height: 26px;
+}
+
+.abssch h4 {
+    font-size: 16px;
+    line-height: 26px;
+}
+
+.abssch img {
+    width: 360px;
+    height: auto;
+}
+
+.abus p {
+    font-size: 20px;
+}
+
+.abot {
+    margin: auto;
+    display: flex;
+}
+
+.abot img {
+    width: 150px;
+    height: 150px;
+    margin: 50px 40px 40px 50px;
+}
+
+.abot p {
+    margin-top: 4.5rem;
+}
+
+.schoolinfo p{
+    margin-top: 1rem;
+}
+
+.abtus {
+    width: 100%;
+    height: 100%;
+}
+
+.abtus img {
+    width: 800px;
+    height: 540px;
+    margin: 0px 30px;
+}
+
+.abtus p {
+    margin-left: 4rem;
+    font-size: 20px;
+}
+
+.frmb input {
+    background-color: #2046ef;
+}
+
+input :hover {
+    background-color: #aeaeb0;
+}
+
+.resultdata .container {
+    margin-top: 3rem;
+}
+
+.result {
+    background-color: rgb(223, 246, 140);
+    font-weight: 600;
+    margin-top: 3.25rem;
+    border-radius: 4px;
+    padding: 1.5rem;
+}
+
+.resfile {
+    margin-bottom: 0.5rem;
+}
+
+.mySlides {
+    display: none;
+}
+
+img {
+    vertical-align: middle;
+}
+
+.numbertext {
+    margin-left: 1rem;
+}
+
+.photos {
+    max-width: 100%;
+    margin: auto;
+    margin-top: 4rem;
+    padding-top: 2.6rem;
+}
+
+.photos img {
+    width: 100%;
+    height: 100vh;
+}
+
+.dot {
+    height: 15px;
+    width: 15px;
+    margin: 0 2px;
+    background-color: #a549ec;
+    border-radius: 50%;
+    display: inline-block;
+    transition: background-color 0.6s ease;
+}
+
+.active {
+    background-color: #5a86ec;
+}
+
+.fade {
+    animation-name: fade;
+    animation-duration: 1.5s;
+}
+
+@keyframes fade {
+    from {
+        opacity: .4
+    }
+
+    to {
+        opacity: 1
+    }
+}
+
+.main {
+    display: flex;
+}
+
+@media print {
+
+    .header,
+    .footer,
+    .bttns {
+        display: none !important;
+    }
+
+    ul,
+    nav {
+        display: none !important;
+    }
+
+    .form {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+    }
+
+    body {
+        background: white !important;
+        color: black !important;
+    }
+
+    @page {
+        margin: 20px;
+    }
+}
+
+.pictta {
+    display: flex;
+}
+
+.container .pictta {
+    margin-top: 5rem;
+    padding-top: 1rem;
+}
+
+.pictta1 {
+    display: flex;
+}
+
+.pictu {
+    width: 100%;
+    height: 100%;
+    display: flex;
+}
+
+.pict img {
+    width: 336px;
+    height: 60vh;
+    margin: 1rem 1rem 1rem 1rem;
+}
+
+.pict :hover {
+    border: 5px solid black;
+}
+
+.pir {
+    display: flex;
+}
+
+.rbanner {
+    width: 100%;
+    height: 100%;
+}
+
+.rbanner img {
+    width: 200vh;
+    height: 550px;
+    margin: 40px 50px;
+}
+
+.games {
+    width: 100%;
+    height: 100%;
+}
+
+.games img {
+    width: 100%;
+    height: auto;
+}
+
+.map iframe {
+    width: 100%;
+    height: 60vh;
+}
+
+.gemap {
+    width: 100%;
+    margin-top: 3.6rem;
+    padding-top: 3rem;
+}
+
+.footer {
+    width: 100%;
+    height: auto;
+    background-color: rgb(255 176 196);
+}
+
+.foot {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.foot .schlogo img{
+    width: 110px;
+    margin-right: 1rem;
+}
+
+.foter span i {
+    margin-top: 0.2rem;
+    font-size: 1.2rem;
+}
+
+.add {
+    margin-left: 10px;
+}
+
+.add p {
+    color: #000;
+    margin-bottom: 0;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.mob {
+    margin-left: 10px;
+    font-size: 16px;
+}
+
+.mob p {
+    margin-bottom: 0;
+    font-weight: 600;
+}
+
+.web {
+    margin-left: 1rem;
+}
+
+.icons h3 {
+    font-weight: 600;
+}
+
+.followus h3 {
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.icon span i {
+    color: #000;
+    margin: 0.2rem 0.5rem 0 0;
+    font-size: 1.3rem;
+}
+
+.icons {
+    position: relative;
+}
+
+.foot span {
+    color: #000;
+}
+
+.foter {
+    display: flex;
+    font-size: 20px;
+    margin-right: 2rem;
+}
+
+.contno {
+    display: flex;
+    font-size: 1.2rem;
+    margin-right: 2rem;
+}
+
+/*          <div class="form">
+            <div class="form1">
+                <div class="form2">
+                    <div class="container">
+                    <div class="scl">
+                        <div class="schol">
+                            <div class="schl">
+                                <img src="logo sc bgr.png" alt="school logo">
+                                <div class="srn">
+                                    <h2>School code: 08140200305 <br> शाकम्भरी विद्या मंदिर शिक्षण संस्थान आलनियावास</h2> <br>
+                                    <table>
+                                        <tr>
+                                            <td>Registration number: </td>
+                                            <td style="border: 1px solid black;">9</td>
+                                            <td style="border: 1px solid black;">7</td>
+                                            <td style="border: 1px solid black;">/</td>
+                                            <td style="border: 1px solid black;">1</td>
+                                            <td style="border: 1px solid black;">9</td>
+                                            <td style="border: 1px solid black;">9</td>
+                                            <td style="border: 1px solid black;">7</td>
+                                            <td style="border: 1px solid black;">-</td>
+                                            <td style="border: 1px solid black;">9</td>
+                                            <td style="border: 1px solid black;">8</td>
+                                        </tr>
+                                    </table>
+                                </div>
+                                <div class="box"><h5>Here Your photo</h5></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="uds">
+                        <div class="udc">
+                            <table>
+                                <tr>
+                                    <td>U Dise:  </td>
+                                    <td style="border: 1px solid black;">0</td>
+                                    <td style="border: 1px solid black;">8</td>
+                                    <td style="border: 1px solid black;">1</td>
+                                    <td style="border: 1px solid black;">4</td>
+                                    <td style="border: 1px solid black;">0</td>
+                                    <td style="border: 1px solid black;">2</td>
+                                    <td style="border: 1px solid black;">0</td>
+                                    <td style="border: 1px solid black;">0</td>
+                                    <td style="border: 1px solid black;">3</td>
+                                    <td style="border: 1px solid black;">0</td>
+                                    <td style="border: 1px solid black;">5</td>
+                                </tr>
+                            </table>
+                        </div>
+                        <div class="srn">
+                            <table style="margin-left: 35px;">
+                                <tr>
+                                    <td>मान्यता क्रमांक: </td>
+                                    <td style="border: 1px solid black;">7</td>
+                                    <td style="border: 1px solid black;">3</td>
+                                    <td style="border: 1px solid black;">6</td>
+                                    <td style="border: 1px solid black;">/</td>
+                                    <td style="border: 1px solid black;">2</td>
+                                    <td style="border: 1px solid black;">0</td>
+                                    <td style="border: 1px solid black;">1</td>
+                                    <td style="border: 1px solid black;">7</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="form0" onsubmit="return printForm()">
+                        <label for="name">Student's name/छात्र का नाम: </label>
+                        <input type="text" placeholder="Enter Name" style="width: 300px;" required><br><br>
+                        <label for="gender" style="margin-right: 10px;">Gender: </label>
+                        <input type="radio" id="gender" name="gender">
+                        <label for="male" style="margin-right: 15px;">Male</label>
+                        <input type="radio" id="gender" name="gender">
+                        <label for="female" style="margin-right: 15px;">Female</label>
+                        <input type="radio" id="gender" name="gender">
+                        <label for="other" style="margin-right: 70px;">Other</label>
+                        <label for="name">Class/कक्षा: </label>
+                    <select name="Class" id="number">
+                        <option value="select">--Select Class--</option>
+                        <option value="1st">1st Class</option>
+                        <option value="2nd">2nd Class</option>
+                        <option value="3rd">3rd Class</option>
+                        <option value="4th">4th Class</option>
+                        <option value="5th">5th Class</option>
+                        <option value="6th">6th Class</option>
+                        <option value="7th">7th Class</option>
+                        <option value="8th">8th Class</option>
+                        <option value="9th">9th Class</option>
+                        <option value="10th">10th Class</option>
+                        <option value="11th">11th Class</option>
+                        <option value="12th">12th Class</option>
+                    </select>
+                    <label for="subject" style="margin-left: 60px;">Subject : </label>
+                    <select name="Class" id="number">
+                        <option value="select">--Select One--</option>
+                        <option value="10th class">Under 10th Class</option>
+                        <option value="11th, 12th class">11th to 12th Class</option>
+                    </select><br><br>
+                    <label for="name">Mother's name/माँ का नाम: </label>
+                    <input type="text" id="name" name="name" placeholder="Enter Mother's Name" style="width: 310px; margin-right: 50px;" required>
+                    <label for="name">Father's name/पिता का नाम: </label>
+                    <input type="text" id="name" name="name" placeholder="Enter Father's Name" style="width: 315px;" required><br> <br>
+                    <label for="name">Business/व्यापार: </label>
+                    <input type="text" id="name" name="name" placeholder="Business" style="width: 360px;" required><br><br>
+                    <label for="name">Aadhar No/आधार नंबर: </label>
+                    <input type="file"style="width: 295px; margin-right: 15px;" required>
+                    <label for="phone">Mobile No/मोबाइल नंबर: </label>
+                    <input type="tel" id="phone" name="phone" placeholder="Enter Your phone number" style="width: 300px;" required><br> <br>
+                    <label for="name">Caste/जाति: </label>
+                    <select name="caste" id="caste" style="margin-left: 20px;">
+                        <option value="caste">--Select Caste--</option>
+                        <option value="gen">GEN</option>
+                        <option value="obc">OBC</option>
+                        <option value="sc/st">SC/ST</option>
+                        <option value="bpl">BPL</option>
+                        <option value="other">Other</option>
+                    </select>
+                    <label for="name" style="margin-left: 30px;">Category: </label>
+                    <select name="cetagory" id="category" style="margin-left: 5px;">
+                        <option value="select category">--Select Category--</option>
+                        <option value="bpl">BPL</option>
+                        <option value="ews">EWS</option>
+                    </select>
+                    <label for="religion" style="margin-left: 20px;">Religion: </label>
+                    <select id="religion" name="religion">
+                        <option value="">--Select Religion--</option>
+                        <option value="christianity">Christianity</option>
+                        <option value="islam">Islam</option>
+                        <option value="hinduism">Hinduism</option>
+                        <option value="buddhism">Buddhism</option>
+                        <option value="judaism">Judaism</option>
+                        <option value="atheist">Atheist</option>
+                        <option value="other">Other</option>
+                    </select><br><br>
+                        
+                        <label for="language-select">भाषा चुनें:</label>
+                        <select id="language-select" onchange="changeLanguage(this.value)">
+                            <option value="en">English</option>
+                            <option value="hi">हिन्दी</option>
+                        </select>
+                        <label id="dob-label" for="dob-input" style="margin-left: 60px;">Date of Birth:</label>
+                        <input type="date" id="dob-input" name="dob">
+                    
+                    <script>
+                        const translations = {
+                            en: {
+                                dobLabel: "Date of Birth:",
+                                languageSelect: "Select Language:"
+                            },
+                            hi: {
+                                dobLabel: "जन्म तिथि:",
+                                languageSelect: "भाषा चुनें:"
+                            }
+                        };
+                    function changeLanguage(lang) {
+                        document.getElementById('dob-label').innerText = translations[lang].dobLabel;
+                        document.querySelector('label[for="language-select"]').innerText = translations[lang].languageSelect;
+                        document.documentElement.lang = lang;
+                    }
+                    const userLang = navigator.language.split('-')[0];
+                    if (userLang === 'hi' || userLang === 'en') {
+                        document.getElementById('language-select').value = userLang;
+                        changeLanguage(userLang);
+                    }
+                    </script><br><br>
+                    <div class="plb">
+                        <label for="name" style="margin-right: 20px;">* Birth/जन्म स्थान: </label>
+                        <input type="text" id="name" name="name" placeholder="Enter Your Birth Place" style="width: 300px;" required><br><br>
+                        <label for="name" style="margin-left: 20px;">City/शहर: </label><br><br>
+                        <input type="text" id="name" name="name" placeholder="Enter City" style="width: 300px;" required><br><br>
+                    </div> <br>
+                    <label for="name">Dist./ज़िला: </label>
+                    <input type="text" id="name" name="name" placeholder="Enter District" style="width: 300px;" required>
+                    <label for="name" style="margin-left: 20px;">State/राज्य: </label>
+                    <input type="text" id="name" name="name" placeholder="Enter State" style="width: 300px;" required><br><br>
+                    <label for="name">Mothertounge/मातृभाषा: </label>
+                    <input type="text" id="name" name="name" placeholder="Enter Mothertounge" style="width: 270px;" required>
+                    <label for="name" style="margin-left: 35px;">* Phy p/D/शारीरिक समस्याएं/विकलांगता: </label>
+                    <input type="radio" id="name" name="name" required>
+                    <label for="text" id="name" style="margin-right: 15px;">abled</label>
+                    <input type="radio" id="name" name="name" required>
+                    <label for="text" id="name">disabled</label><br> <br>
+                    <label for="name">* Name sch Last Att./अंतिम बार जिस स्कूल में पढ़ाई की उसका नाम: </label>
+                    <input type="text" id="name" name="name" placeholder="Enter School Last Attended" style="width: 400px;" required><br> <br>
+                    <label for="name">Residential Address/आवासीय पता: </label>
+                    <input type="text" id="name" name="name" placeholder="Enter Your Address" style="width: 370px;" required>
+                    <label for="name"></label>
+                    <label for="City" style="margin-left: 20px;">City: </label>
+                    <input type="text" id="name" name="name" placeholder="Enter Your City" style="width: fit-content;"><br><br>
+                    <label for="State">State: </label>
+                    <input type="text" id="name" name="name" placeholder="Enter Your State" style="width: fit-content;">
+                    <label for="pinno" style="margin-left: 20px;">Pin code: </label>
+                    <input type="number" style="background: transparent; border: none; border-bottom: 1px solid #000; padding: 5px; width: fit-content;"><br><br>
+                    <label for="mi">Medical Information(is compalsary): </label>
+                    <label for="City" style="margin-left: 20px;">(A) Blood Group: </label>
+                    <input type="text" style="background: transparent; border: none; border-bottom: 1px solid #000; padding: 5px; width: fit-content;"><br><br>
+                    <label for="City">(B)Identification Mark: </label>
+                    <input type="text" style="background: transparent; border: none; border-bottom: 1px solid #000; padding: 5px; width: fit-content;">
+                    <label for="sign"  style="margin-left: 20px;">Signiture: </label>
+                    <input type="text" style="background: transparent; border: none; border-bottom: 1px solid #000; padding: 5px; width: fit-content; margin-left: 10px;" required><br><br>
+                </div>
+                <p>* Birth Place * Physical problems/Disability  * Name of the School Last Attended</p><br>
+                <div class="bttns">
+                    <button type="submit">Submit</button>
+                    <button type="button" onclick="window.print()">Print Form</button>
+                </div>
+                </div>
+            </div>
+        </div>
+    </div> */
