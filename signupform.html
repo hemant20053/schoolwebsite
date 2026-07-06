@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Signup Form</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(rgba(0, 70, 140, 0.7), rgba(0, 70, 140, 0.7)),
+                url("school.jpg");
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            width: 400px;
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, .3);
+            overflow: hidden;
+        }
+
+        .header {
+            background: #004d99;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        .header img {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background: white;
+            padding: 5px;
+            margin-bottom: 10px;
+        }
+
+        .header h2 {
+            margin-bottom: 5px;
+        }
+
+        form {
+            padding: 30px;
+        }
+
+        .input-group {
+            margin-bottom: 18px;
+        }
+
+        .input-group label {
+            display: block;
+            margin-bottom: 6px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        .input-group input {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 15px;
+        }
+
+        .input-group input:focus {
+            outline: none;
+            border-color: #004d99;
+        }
+
+        button {
+            width: 100%;
+            padding: 13px;
+            background: #004d99;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 17px;
+            cursor: pointer;
+            transition: .3s;
+        }
+
+        button:hover {
+            background: #003366;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 15px;
+            background: #f2f2f2;
+        }
+
+        .footer a {
+            text-decoration: none;
+            color: #004d99;
+            font-weight: bold;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="header">
+            <img src="https://png.pngtree.com/png-clipart/20230623/original/pngtree-school-logo-design-template-vector-png-image_9204124.png"
+                alt="School Logo">
+            <h2>Sakhambhari Vidya Mandir, Surajgarh Road,
+                Alaniyawas</h2>
+            <p>Student Login Form</p>
+        </div>
+
+        <form action="signupform.php" method="post">
+
+            <div class="input-group">
+                <label>First Name</label>
+                <input type="text" name="fname" placeholder="Enter First Name" required>
+            </div>
+
+            <div class="input-group">
+                <label>Last Name</label>
+                <input type="text" name="lname" placeholder="Enter Last Name" required>
+            </div>
+
+            <div class="input-group">
+                <label>Username</label>
+                <input type="text" name="uname" placeholder="Enter Username" required>
+            </div>
+
+            <div class="input-group">
+                <label>Password</label>
+                <input type="password" name="pass" placeholder="Enter Password" required>
+            </div>
+
+            <div class="input-group">
+                <label>Image</label>
+                <input type="file" name="proimg" required>
+            </div>
+
+            <button type="submit" name="signup">Login</button>
+        </form>
+
+        <div class="footer">
+            Already have an account?
+            <a href="School.html">Login Here</a>
+        </div>
+
+    </div>
+
+</body>
+
+</html>
